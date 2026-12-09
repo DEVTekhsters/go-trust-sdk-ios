@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GoTrustSdkIos",
-            url: "https://github.com/DEVTekhsters/go-trust-sdk-ios/releases/download/1.0.3/GoTrustSdkIos-1.0.3.xcframework.zip",
-            checksum: "20c481e32f7d54163cbabecede1db632e8c25ffd161cb61448dbecb6998099e4"
+            url: "https://github.com/DEVTekhsters/go-trust-sdk-ios/releases/download/1.0.4/GoTrustSdkIos-1.0.4.xcframework.zip",
+            checksum: "aa98dd0eeb7e402079ed8f8b68c12ac85cd37343320adb37a3f1d1fc585a42f0"
         )
     ]
 )
